@@ -1,13 +1,14 @@
 {
   "credits": "nx809j",
   "showDialog": true,
-  "title": "Pesan untuk kreator",
-  "message": "Halo kreator! Ketuk Buka tautan untuk melihat informasinya.",
+  "canClose": false,
+  "title": "PEMBARUAN TERSEDIA",
+  "message": "Silakan perbarui aplikasi untuk melanjutkan.",
   "showNegativeButton": true,
-  "negativeButtonText": "Buka tautan",
-  "negativeButtonUrl": "https://github.com/nx809j/cc",
+  "negativeButtonText": "UPDATE",
+  "negativeButtonUrl": "https://example.com/download.apk",
   "showPositiveButton": false,
-  "positiveButtonText": "Tutup",
-  "maxShowCount": 3,
-  "controlByShowCount": false
+  "positiveButtonText": "TUTUP",
+  "showRetryButton": false,
+  "showExitButton": false
 }
