@@ -1,13 +1,13 @@
 {
   "credits": "nx809j",
-  "showDialog": false,
-  "title": "NX809J GITHUB TEST",
-  "message": "GitHub checker connected",
+  "showDialog": true,
+  "title": "Pesan untuk kreator",
+  "message": "Halo kreator! Ketuk Buka tautan untuk melihat informasinya.",
   "showNegativeButton": true,
-  "negativeButtonText": "UPDATE",
+  "negativeButtonText": "Buka tautan",
   "negativeButtonUrl": "https://github.com/nx809j/cc",
-  "showPositiveButton": false,
-  "positiveButtonText": "OK",
+  "showPositiveButton": true,
+  "positiveButtonText": "Tutup",
   "maxShowCount": 3,
-  "controlByShowCount": false
+  "controlByShowCount": true
 }
