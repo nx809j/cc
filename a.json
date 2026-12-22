@@ -1,21 +1,15 @@
 {
   "credits": "nx809j",
   "showDialog": true,
-  "canClose": true,
+  "canClose": false,
+  "noButtons": true,
   "title": "Terdeteksi Versi Lama",
   "message": "Hapus versi lama atau jika masih ada file capcut yang lain sistem mendeteksinya secara otomatis",
   "showNegativeButton": false,
-  "negativeButtonText": "Perbarui Sekarang",
-  "negativeButtonUrl": "https://github.com/nx809j/cc",
   "showPositiveButton": false,
-  "positiveButtonText": "Tutup",
-  "maxShowCount": 3,
-  "controlByShowCount": false,
-  "closeOnBack": true,
+  "showRetryButton": false,
+  "showExitButton": false,
+  "closeOnBack": false,
   "closeOnOutside": false,
-  "closeOnLink": true,
-  "showRetryButton": true,
-  "retryButtonText": "Cek lagi",
-  "showExitButton": true,
-  "exitButtonText": "Keluar"
-}
+  "closeOnLink": false,
+  "controlByShowCount": false
