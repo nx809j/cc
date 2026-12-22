@@ -6,8 +6,8 @@
   "showNegativeButton": true,
   "negativeButtonText": "Buka tautan",
   "negativeButtonUrl": "https://github.com/nx809j/cc",
-  "showPositiveButton": true,
+  "showPositiveButton": false,
   "positiveButtonText": "Tutup",
   "maxShowCount": 3,
-  "controlByShowCount": true
+  "controlByShowCount": false
 }
