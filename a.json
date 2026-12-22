@@ -1,6 +1,6 @@
 {
   "credits": "nx809j",
-  "showDialog": true,
+  "showDialog": false,
   "canClose": false,
   "title": "PEMBARUAN TERSEDIA",
   "message": "Silakan perbarui aplikasi untuk melanjutkan.",
