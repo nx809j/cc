@@ -1,6 +1,6 @@
 {
   "credits": "nx809j",
-  "showDialog": false,
+  "showDialog": true,
   "canClose": false,
   "noButtons": true,
   "title": "Terdeteksi Versi Lama",
